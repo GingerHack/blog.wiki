@@ -1,3 +1,4 @@
 - [ホーム](Home)
 - [記事の書き方](Write-A-Post)
 - [カテゴリについて](About-Category)
+- [タグについて](About-Tags)
